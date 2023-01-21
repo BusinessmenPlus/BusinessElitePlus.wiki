@@ -5,7 +5,7 @@ Applied energistics 2 (AE2) is a mod all mass storage systems and automation. Yo
 
 Video tutorials: 
 1.18 and under:
-https://www.youtube.com/playlist?list=PLyeL24Z7XiPlSJz-M8bOu_5Jd9EjMTobV
+<https://www.youtube.com/playlist?list=PLyeL24Z7XiPlSJz-M8bOu_5Jd9EjMTobV>
 
 1.19+: 
-https://www.youtube.com/playlist?list=PLz9AkOmMlH1lI4H3GeBQ3VzEKlcDDNO8_
+<https://www.youtube.com/playlist?list=PLz9AkOmMlH1lI4H3GeBQ3VzEKlcDDNO8_>
