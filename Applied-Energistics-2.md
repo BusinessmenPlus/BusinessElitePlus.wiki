@@ -1,9 +1,12 @@
-Applied energistics 2 (AE2) is a mod all mass storage systems and automation. You can use the mod to store all your items, blocks, fluids and gases all in one neat and tidy space. 
+# Applied energistics 2 (AE2) 
+Is a mod all mass storage systems and automation. You can use the mod to store all your items, blocks, fluids and gases all in one neat and tidy space. 
 
 
+Mod: 
+<https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2>
 
+## Video tutorials:
 
-Video tutorials:
 1.18 and under:
 <https://www.youtube.com/playlist?list=PLyeL24Z7XiPlSJz-M8bOu_5Jd9EjMTobV>
 
