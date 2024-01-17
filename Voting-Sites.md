@@ -4,3 +4,5 @@
 2: https://minecraft-server-list.com/server/502016/
 
 3: https://www.serverpact.com/vote-19662
+
+4: https://mineservers.com/server/3rpXgoHI/vote
