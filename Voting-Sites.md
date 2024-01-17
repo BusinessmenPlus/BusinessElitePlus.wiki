@@ -10,3 +10,5 @@
 5: https://mineservers.com/server/3rpXgoHI/vote
 
 6: https://topg.org/minecraft-servers/server-660528
+
+7: https://minecraft-mp.com/server/328335/vote/
