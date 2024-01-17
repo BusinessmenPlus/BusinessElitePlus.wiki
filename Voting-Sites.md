@@ -8,3 +8,5 @@
 4: https://www.serverpact.com/vote-19662
 
 5: https://mineservers.com/server/3rpXgoHI/vote
+
+6: https://topg.org/minecraft-servers/server-660528
