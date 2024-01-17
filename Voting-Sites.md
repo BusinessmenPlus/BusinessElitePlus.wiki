@@ -2,3 +2,5 @@
 1: https://www.planetminecraft.com/server/businesselite-plus/vote/
 
 2: https://minecraft-server-list.com/server/502016/
+
+3: https://www.serverpact.com/vote-19662
